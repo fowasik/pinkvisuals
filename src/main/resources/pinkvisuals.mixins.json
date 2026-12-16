@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.pinkvisuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["SkyMixin", "FogMixin", "ContainerScreenAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}

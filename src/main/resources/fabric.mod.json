@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "pinkvisuals",
+  "version": "1.0.0",
+  "name": "Pink Visuals",
+  "description": "Pink sky, black wings, halo, trail, particles, TapeMouse, ItemScroller",
+  "environment": "client",
+  "entrypoints": { "client": ["com.pinkvisuals.PinkVisuals"] },
+  "mixins": ["pinkvisuals.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
